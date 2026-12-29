@@ -2,8 +2,8 @@ name : My First CI Pipeline
 on :
   [push]
 jobs:
- job : hello
- runs-on : ubuntu-latest
- steps: 
-  -  name : print hello
-  run : echo "Hello DevOps Engineer"
+  hello : 
+   runs-on : ubuntu-latest
+   steps: 
+    -  name : print hello
+       run : echo "Hello DevOps Engineer"
