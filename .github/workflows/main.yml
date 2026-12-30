@@ -1,9 +1,9 @@
-name : My First CI Pipeline
+name : who triggered
 on :
-  [push]
-jobs:
-  hello : 
-   runs-on : ubuntu-latest
-   steps: 
-    -  name : print hello
-       run : echo "Hello DevOps Engineer"
+ [push]
+ workflow_dispatch:
+jobs :
+  runs-on : ubuntu-latest
+  steps: 
+  - name : who commit
+  - run : echo "it is commited bu ${{github.actor}} and ${{github.sha}}"
