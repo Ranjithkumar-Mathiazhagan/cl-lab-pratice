@@ -1,10 +1,19 @@
-name : who triggered
+name : get app name 
 on :
  push :
- workflow_dispatch:
-jobs :
-  practice:
+ workflow_dispatch :
+jobs: 
+ check :
+  runs-on : ubuntu-latest
+  steps:
+   - name : checking the environemnt
+     run : echo "checking"
+ report: 
    runs-on : ubuntu-latest
-   steps: 
-    - name : who commit
-      run : echo "it is commited bu ${{github.actor}} and ${{github.sha}}"
+   needs : check
+   
+   steps :
+    - name : get app name
+      env :
+       APP_NAME : my-app
+      run : "get app name $APP_NAME"
