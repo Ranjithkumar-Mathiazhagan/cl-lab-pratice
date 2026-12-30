@@ -1,9 +1,10 @@
 name : who triggered
 on :
- [push]
+ push :
  workflow_dispatch:
 jobs :
-  runs-on : ubuntu-latest
-  steps: 
-  - name : who commit
-  - run : echo "it is commited bu ${{github.actor}} and ${{github.sha}}"
+  practice:
+   runs-on : ubuntu-latest
+   steps: 
+    - name : who commit
+      run : echo "it is commited bu ${{github.actor}} and ${{github.sha}}"
