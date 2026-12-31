@@ -16,4 +16,4 @@ jobs:
     - name : get app name
       env :
        APP_NAME : my-app
-      run : "get app name $APP_NAME"
+      run : echo "get app name $APP_NAME"
