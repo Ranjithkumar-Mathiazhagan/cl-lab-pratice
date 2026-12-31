@@ -19,9 +19,9 @@ jobs :
           terraform_version: "1.17.3"
       - name : intialise 
         run : terraform init
-      - name : intialise 
+      - name : terraform format
         run : terraform fmt
-      - name : intialise 
+      - name : terraform validate
         run : terraform validate
-      - name : intialise 
-        run : terraform apply
+      - name :  terraform plan
+        run : terraform plan
